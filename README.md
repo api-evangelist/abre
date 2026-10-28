@@ -64,22 +64,99 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-Abre is a K-12 education data platform, founded in 2017 in Cincinnati, Ohio, that consolidates
-student, staff and operational data from a district's student information system and its EdTech
-tools into a single role-based interface built around a Student360 learner profile. It ships as a
-set of apps — Analytics and Insight dashboards, Assessment, Health & Wellness, MTSS & Intervention,
-Student Success & ePortfolio, Staff Development, Communication & Engagement, Curriculum, Learn and
-Focus — plus a marketplace of shareable dashboard packs, plans, forms, courses and surveys.
+Abre is a K-12 education data platform, founded in 2017 in Cincinnati, Ohio, that consolidates student, staff and operational data from a district's student information system and its EdTech tools into a single interface built around a Student360 learner profile. The platform ships as a set of role-based apps — Analytics and Insight dashboards, Assessment, Health & Wellness, MTSS & Intervention, Student Success & ePortfolio, Staff Development, Communication & Engagement, Curriculum, Learn and Focus — plus a marketplace of shareable dashboard packs, plans, forms, courses and surveys. Abre is sold to districts as a managed Data-as-a-Service engagement rather than as a developer product: it is a heavy CONSUMER of other people's APIs and publishes none of its own. Districts feed Abre through five documented rostering paths — an automated SIS integration over SFTP, SchoolDay (GG4L) School Passport, ClassLink OneRoster, OneRoster ZIP files dropped on SFTP, and a native 1EdTech OneRoster 1.1 REST API sync authenticated with OAuth 2.0 — and sign in through OAuth 2.0 SSO with Google, Microsoft, Apple, ClassLink, Clever, GG4L or Facebook. As of this profiling pass Abre publishes no developer portal, no API reference, no OpenAPI or other machine-readable contract, no SDKs and no public MCP or agent surface; its public technical surface is a Zendesk help center of integration guides for the APIs it ingests.
 
-**Abre consumes education APIs; it publishes none.** Districts feed Abre through five documented
-rostering paths — an automated SIS integration over SFTP, SchoolDay (GG4L) School Passport,
-ClassLink OneRoster, OneRoster ZIP files over SFTP, and a native 1EdTech OneRoster 1.1 REST API
-sync authenticated with OAuth 2.0 — and sign in through OAuth 2.0 SSO with Google, Microsoft,
-Apple, ClassLink, Clever, GG4L or Facebook. As of 2026-09-06 Abre publishes no developer portal,
-no API reference, no OpenAPI or other machine-readable contract, no SDKs, no webhooks, and no MCP
-or agent surface. See `apis.yml` `x-coverage` for the probed evidence.
+**Areas:** Company · Education · K-12 · EdTech · Education Data · Student Information Systems · Rostering · Interoperability · OneRoster · Analytics · Dashboards · SSO
 
-- Website: https://abre.com/
-- Help center: https://help.abre.io/hc/en-us
-- Status: https://help.abre.io/hc/en-us/articles/4405261788699-Abre-Status
-- GitHub organization: https://github.com/abreio (zero public repositories)
+## Abre on APIs.io
+
+Everything profiled for Abre is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/abre/](https://apis.io/providers/abre/)** — or go straight to one of the APIs or properties below.
+
+### Published properties
+
+Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
+
+#### Security (1)
+
+Authentication, trust centre, and vulnerability disclosure.
+
+- [Abre Domain Security](https://apis.io/security/abre/abre-domain-security/)
+
+#### Plans and pricing (1)
+
+Published plans, tiers and prices.
+
+- [Abre Plans Pricing](https://apis.io/plans/abre/abre-plans-pricing/)
+
+#### Rate limits (1)
+
+Published request limits.
+
+- [Abre Rate Limits](https://apis.io/rate-limits/abre/abre-rate-limits/)
+
+## Where to find this API
+
+Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
+
+- [Website](https://abre.com/)
+- [Pricing](https://abre.com/pricing/)
+- [Support](https://help.abre.io/hc/en-us)
+- [Blog](https://abre.com/resources/blog/)
+- [Compliance](https://abre.com/privacyandcompliance/)
+- [Terms of service](https://abre.com/privacyandcompliance/terms-of-use/)
+- [Privacy policy](https://abre.com/privacyandcompliance/privacy/)
+- [GitHub](https://github.com/abreio)
+- [Status](https://help.abre.io/hc/en-us/articles/4405261788699-Abre-Status)
+
+## API Evangelist rating
+
+**Kin Score 19.5** — emerging · rubric 0.24.0 · scored 2026-10-17
+
+| Facet | Score |
+|---|---|
+| Discoverability | 48.2 |
+| Contract quality | 0.0 |
+| Contract governance | 18.2 |
+| Operational transparency | 18.4 |
+| Developer ergonomics | 7.1 |
+| Access clarity | 39.5 |
+
+**Agent readiness 2.5** — human-only
+
+| Agent-readiness dimension | Result |
+|---|---|
+| Spec Presence | — |
+| Agentic Access | — |
+| Reversibility Documented | — |
+| MCP Server | — |
+| Auth Clarity | — |
+| Idempotency | — |
+| Error Semantics | — |
+| OpenAPI Examples | — |
+| Rate Limit Signal | documented (partial credit) |
+| Event Surface Described | — |
+| Agent Skills | — |
+| Well Known Catalog | — |
+| Consent Identity | — |
+| Agent Card | — |
+| Dry Run Mode | — |
+| Delegated Identity | — |
+| Protected Resource Metadata | — |
+| Dynamic Client Registration | — |
+| Agentic Commerce | — |
+
+**Regulatory alignment 23.5** — Education & Research
+
+The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/abre/](https://apis.io/providers/abre/).
+
+## How this profile is made
+
+API Evangelist profiles a company's public API surface the way a developer would find it: the website, developer portal and documentation, the specifications it publishes, its public repositories, and its pricing, status and changelog pages. From that it derives the properties above — contracts split per API, workflows, schemas, collections, governance rules, plans and rate limits — and scores them against the published [Kin Score rubric](https://github.com/api-evangelist/kin-score).
+
+The artifacts are published on [APIs.io](https://apis.io), not in this repository. This repository is the public record for Abre: the place to say something is wrong, missing or out of date, and to ask for a re-score or a removal.
+
+## Open an issue
+
+- **Something about this listing** — a wrong description, a missing API, a stale artifact or a question about the rating: [open an issue on this repository](https://github.com/api-evangelist/abre/issues/new).
+- **A new API, or one that is not in the catalog yet** — [submit it on APIs.io](https://apis.io/add/).
+- **Anything else** — [the APIs.io inbox](https://github.com/api-search/inbox/issues/new) or [info@apievangelist.com](mailto:info@apievangelist.com).
